@@ -1,0 +1,5 @@
+logs
+*.log
+normalize_images.ps1
+.vercel
+.env*
